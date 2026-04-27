@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Gallery Kucing</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<a href="./index.html">Home</a>
+<a href="./form.html">Daftar</a>
+<a href="./gallery.html">Gallery</a>
+</nav>
+
+<h1>🐱 Gallery Kucing</h1>
+
+<h2>Gambar Kucing</h2>
+<img id="gambar" src="https://i.pinimg.com/736x/9e/4a/43/9e4a436cda50965c2f6fbf4a35903277.jpg">
+
+<br><br>
+<button onclick="gantiGambar()">Ganti Gambar</button>
+
+<h2>Video Kucing Lucu</h2>
+<iframe width="400" height="250"
+src="https://www.youtube.com/embed/MYFYjzJt-u8"
+title="Video kucing"
+allowfullscreen>
+</iframe>
+
+<h2>Audio Suara Kucing</h2>
+<audio controls>
+  <source src="dragon-studio-cute-cat-meow-472372.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function gantiGambar(){
+    let img = document.getElementById("gambar");
+    if(img.src.includes("400/250")){
+        img.src = "https://i.pinimg.com/1200x/11/f6/6c/11f66c7b0d52e0c577d64d2aee5ffcf6.jpg";
+    } else {
+        img.src = "https://i.pinimg.com/736x/58/1e/4f/581e4fb589650e2638958ee2d88b4fd4.jpg";
+    }
+}
+</script>
+
+</body>
+</html>
